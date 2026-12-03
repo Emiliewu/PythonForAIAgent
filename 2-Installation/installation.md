@@ -235,9 +235,6 @@ After installing `VS Code`, install the following extensions:
 
   Automatically formats Python code using the Black code formatter, helping maintain a consistent coding style.
 
-- **Chinese (Simplified)**
-
-  Translates the VS Code interface into Simplified Chinese, making it more beginner-friendly for Chinese-speaking users. This extension is optional.
 
 ### VS Code Configuration
 
